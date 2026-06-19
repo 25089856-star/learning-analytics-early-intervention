@@ -1,0 +1,25 @@
+Source,Target,Value,Stage
+Strong Foundation,Consistent,28,Profile_to_Engagement
+Strong Foundation,Recovering,4,Profile_to_Engagement
+Strong Foundation,Cramming,2,Profile_to_Engagement
+Strong Foundation,Silent,1,Profile_to_Engagement
+Moderate Foundation,Consistent,16,Profile_to_Engagement
+Moderate Foundation,Recovering,14,Profile_to_Engagement
+Moderate Foundation,Cramming,18,Profile_to_Engagement
+Moderate Foundation,Silent,12,Profile_to_Engagement
+Weak Foundation,Consistent,3,Profile_to_Engagement
+Weak Foundation,Recovering,5,Profile_to_Engagement
+Weak Foundation,Cramming,9,Profile_to_Engagement
+Weak Foundation,Silent,8,Profile_to_Engagement
+Consistent,Distinction,45,Engagement_to_Outcome
+Consistent,Credit,2,Engagement_to_Outcome
+Recovering,Distinction,10,Engagement_to_Outcome
+Recovering,Credit,6,Engagement_to_Outcome
+Recovering,Pass,5,Engagement_to_Outcome
+Recovering,Fail,2,Engagement_to_Outcome
+Cramming,Distinction,4,Engagement_to_Outcome
+Cramming,Credit,4,Engagement_to_Outcome
+Cramming,Pass,8,Engagement_to_Outcome
+Cramming,Fail,13,Engagement_to_Outcome
+Silent,Pass,2,Engagement_to_Outcome
+Silent,Fail,19,Engagement_to_Outcome
